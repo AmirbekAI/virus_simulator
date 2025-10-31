@@ -1,0 +1,41 @@
+#Simulation parameters
+SOCIAL_DISTANCING_MODE = "ON"
+
+
+#Space parameters
+WIDTH = 100
+HEIGHT = 100
+
+#Agents parameters
+SPEED = 3
+REPULSION_FORCE = 1.3
+
+#Population parameters
+POPULATION_SIZE = 500
+NUM_CLUSTERS = 4
+INFECTED_POPULATION_PROPORTION = 0.1
+SOCIAL_DISTANCE = 3
+
+HOME_PULL = 0.1
+TRAVEL_PROBABILITY = 0.01
+RETURN_PROBABILITY = 0.8
+
+
+#Virus parameters
+INFECTION_RADIUS = 5
+INFECTION_RATE = 0.4
+MASK_EFFECTIVENESS = 0.3
+MINIMUM_INFECTION_TIME = 100
+RECOVERY_RATE = 0.2
+MORTALITY_RATE = 0.05
+
+#COLORS
+COLORS = {
+    "susceptible": "BLUE",
+    "recovered": "GREEN", 
+    "dead": "GREY",
+    "infected": "RED"
+}
+
+#Animation parameters
+FPS = 30
