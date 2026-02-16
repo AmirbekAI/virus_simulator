@@ -2,11 +2,11 @@
 
 A sophisticated agent-based simulation modeling viral spread through populations using the SIRD (Susceptible, Infected, Recovered, Dead) epidemiological model. This project provides a visual, real-time simulation framework to understand how diseases spread through communities based on individual behaviors and interventions.
 
-## 🎯 Project Purpose
+## Project Purpose
 
 This simulator was developed to model pandemic dynamics and could serve as a valuable tool for **small cities and communities during future pandemics**. By simulating different intervention scenarios (mask usage, social distancing, travel restrictions), city planners and health officials can make data-driven decisions to protect their populations.
 
-## 🌟 Features
+## Features
 
 - **Agent-Based Modeling**: Individual agents with realistic behaviors including movement, travel, and social distancing
 - **SIRD Model**: Epidemiological modeling of Susceptible, Infected, Recovered, and Dead populations
@@ -20,7 +20,7 @@ This simulator was developed to model pandemic dynamics and could serve as a val
   - Statistical curves tracking all population states
 - **Configurable Parameters**: Comprehensive configuration for all simulation aspects
 
-## 📊 How It Works
+## How It Works
 
 Each agent in the simulation:
 - Moves according to realistic patterns (local movement, travel, returning home)
@@ -35,7 +35,7 @@ The simulation models realistic behaviors like:
 - Social distancing (agents avoid getting too close to others)
 - Natural recovery and mortality rates
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -103,7 +103,7 @@ All simulation parameters can be customized in `config.py`:
 - **Research**: Study disease dynamics under various conditions
 - **Emergency Planning**: Prepare healthcare systems for surge capacity
 
-## 🤝 Contributing
+## Contributing
 
 **This project needs your help!** While this simulator demonstrates valuable concepts, there's tremendous potential for improvement to make it a truly useful tool for cities during pandemics.
 
@@ -138,7 +138,7 @@ Contributions of all kinds are welcome:
 - UI/UX enhancements
 - Research and validation
 
-## 📝 Future Vision
+## Future Vision
 
 We envision this simulator evolving into a comprehensive pandemic planning tool where:
 - City officials can upload their specific demographics and geography
@@ -148,11 +148,11 @@ We envision this simulator evolving into a comprehensive pandemic planning tool 
 
 **Your contribution could directly help save lives during future pandemics.**
 
-## 📄 License
+## License
 
 This project is open source and available for modification and distribution.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Built to contribute to better pandemic preparedness. Every contribution brings us closer to protecting our communities.
 
